@@ -23,14 +23,6 @@ A finance analyst at Halcyon Wealth Partners followed a recycled Discord invite 
 * Gained hands-on experience tracing social engineering vectors (Discord lures) using proxy and firewall logs.
 * Learned how to identify initial loader execution and map out C2 communication channels.
 * Built foundational incident response workflows applicable to entry-level SOC roles.
-
-## Lab Details
-* **Platform:** [SOC Simulator]
-* **Operation:** [Hijacked Discord Invite to ClickFix Loader: Tracing the Lure](https://www.socsimulator.com/training-operations/discord-invite-hijack-clickfix-loader-walkthrough)
-* **Difficulty:** Easy
-* **Core Skills:** SIEM, Firewall (FW) Analysis, Threat Intelligence (INTEL)
-* **Status:** Completed (100%)
-
 ![SOC Simulator Completion](./SOC-LAB-COMPLETION_Firefox.jpg).
 ---
 
@@ -57,8 +49,6 @@ An accounts-payable clerk opened a spoofed voicemail-notification email containi
 * Strengthened incident response skills using XDR and SIEM telemetry for threat hunting.
 
 ![Bumblebee Lab Completion](./SOC-LAB-BUMBLEBEE.jpg)
-
----
 
 ## SOC Simulator: Hidden in the Pixels: LSB Steganography Exfil From an Infected Endpoint
 
