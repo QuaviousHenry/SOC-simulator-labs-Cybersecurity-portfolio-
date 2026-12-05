@@ -58,3 +58,30 @@ An accounts-payable clerk opened a spoofed voicemail-notification email containi
 
 ![Bumblebee Lab Completion](./SOC-LAB-BUMBLEBEE.jpg)
 
+---
+
+## SOC Simulator: Hidden in the Pixels: LSB Steganography Exfil From an Infected Endpoint
+
+### Lab Details
+* **Platform:** SOC Simulator
+* **Track:** 2026 Infostealers: The Stealer-Log Economy Track
+* **Operation:** Hidden in the Pixels: LSB Steganography Exfil From an Infected Endpoint
+* **Difficulty:** Intermediate
+* **Core Skills:** XDR, SIEM, Firewall (FW), Threat Intelligence (INTEL), Query Analysis
+* **Status:** Completed (100%)
+
+### Scenario Summary
+A finance analyst was tricked by a fake CAPTCHA (ClickFix) into executing a command that staged hidden PowerShell, downloaded the LummaC2/Vidar-style infostealer, and harvested browser credentials and cookies. To exfiltrate the stolen data off the standard C2 channel, the operator LSB-encoded the payload into an oversized PNG and uploaded it to a public image host.
+
+### Investigation Steps & Findings
+1. **Initial Vector Triage:** Identified the ClickFix social engineering lure and traced the initial execution chain from the user's Run dialog into hidden PowerShell staging.
+2. **Delivery & Payload Analysis:** Isolated the delivery host and recovered the infostealer payload hash responsible for credential harvesting.
+3. **Network & Exfiltration Reconstruction:** Correlated SIEM and perimeter firewall telemetry to detect anomalous outbound uploads of an oversized PNG file used for LSB steganography exfiltration.
+
+### Key Takeaways
+* Strengthened intermediate threat-hunting skills across XDR, SIEM, and network telemetry.
+* Gained hands-on experience reconstructing modern infostealer (LummaC2) execution chains and covert data exfiltration techniques (steganography).
+* Mapped attacker behaviors to key MITRE ATT&CK techniques.
+
+![LSB Steganography Exfil Lab Completion](./SOC-LAB-STEGANOGRAPHY.jpg)
+
